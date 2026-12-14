@@ -28,8 +28,8 @@ export const Footer = () => {
                 <Link
                   key={`${column.title}-${name}`}
                   href={link}
-                  target={link.startsWith("http") ? "_blank" : undefined}
-                  rel={link.startsWith("http") ? "noreferrer noopener" : undefined}
+                  target={link.startsWith("http") || link.endsWith(".pdf") ? "_blank" : undefined}
+                  rel={link.startsWith("http") || link.endsWith(".pdf") ? "noreferrer noopener" : undefined}
                   className="flex flex-row items-center my-[10px] text-gray-400 hover:text-[rgb(112,66,248)] transition"
                 >
                   {Icon && <Icon className="h-4 w-4" />}

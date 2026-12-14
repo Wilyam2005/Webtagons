@@ -2,9 +2,9 @@
 
 import { motion } from "framer-motion";
 import { SparklesIcon } from "@heroicons/react/24/solid";
-import { FaWhatsapp, FaInstagram } from "react-icons/fa";
+import { FaWhatsapp, FaInstagram, FaFilePdf, FaExternalLinkAlt } from "react-icons/fa";
 
-import { CONTACT_INFO } from "@/constants";
+import { BUNDLING_PACKAGE, CONTACT_INFO } from "@/constants";
 import { slideInFromTop } from "@/lib/motion";
 
 export const Contact = () => {
@@ -56,6 +56,20 @@ export const Contact = () => {
         >
           <FaInstagram className="h-6 w-6 text-pink-400" />
           <span>Instagram ({CONTACT_INFO.instagramUsername})</span>
+        </a>
+      </div>
+
+      {/* Bundling Package Guide Shortcut */}
+      <div className="mt-6">
+        <a
+          href={BUNDLING_PACKAGE.pdfUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-[#2A0E61] hover:border-[#7042f88b] bg-[#03001480] hover:bg-[#7042f822] text-xs sm:text-sm text-gray-300 hover:text-white transition backdrop-blur-sm"
+        >
+          <FaFilePdf className="h-4 w-4 text-cyan-300" />
+          <span>Lihat Daftar Harga &amp; Website Bundling Package (PDF)</span>
+          <FaExternalLinkAlt className="h-3 w-3 opacity-75" />
         </a>
       </div>
     </section>

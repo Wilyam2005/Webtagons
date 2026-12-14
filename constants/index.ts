@@ -589,6 +589,11 @@ export const FOOTER_DATA = [
         icon: null,
         link: "#services",
       },
+      {
+        name: "Bundling Package (PDF)",
+        icon: null,
+        link: "/documents/webtagons-bundling-package.pdf",
+      },
     ],
   },
   {
@@ -656,4 +661,26 @@ export const CONTACT_INFO = {
   whatsappLink: "https://wa.me/6285190066709",
   instagramUsername: "@webtagons",
   instagramLink: "https://www.instagram.com/webtagons/",
+} as const;
+
+export const BUNDLING_PACKAGE = {
+  pdfUrl: "/documents/webtagons-bundling-package.pdf",
+  downloadName: "WEBTAGONS-Website-Bundling-Package.pdf",
+  highlights: [
+    {
+      name: "CompanyWeb",
+      startingPrice: "Mulai Rp 3 Jt",
+      tiers: "Basic · Profesional · Premium",
+    },
+    {
+      name: "EduSystem",
+      startingPrice: "Mulai Rp 5 Jt",
+      tiers: "Edu Start · Edu Plus · Edu Max",
+    },
+    {
+      name: "Connectivity",
+      startingPrice: "Mulai Rp 1 Jt",
+      tiers: "Lite · Plus · Max",
+    },
+  ],
 } as const;

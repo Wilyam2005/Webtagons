@@ -2,8 +2,10 @@
 
 import { useEffect, useRef } from "react";
 import { SparklesIcon } from "@heroicons/react/24/solid";
+import { FaFilePdf } from "react-icons/fa";
 import { motion } from "framer-motion";
 
+import { BUNDLING_PACKAGE } from "@/constants";
 import {
   slideInFromLeft,
   slideInFromRight,
@@ -74,13 +76,22 @@ export const About = () => {
 
           <motion.div
             variants={slideInFromLeft(1)}
-            className="flex items-center gap-4 pt-2"
+            className="flex flex-wrap items-center gap-4 pt-2"
           >
             <a
               href="#services"
               className="py-3 px-6 button-primary text-center text-white cursor-pointer rounded-lg text-sm font-medium hover:scale-105 transition shadow-md shadow-[#2A0E61]/50"
             >
               Explore Our Services
+            </a>
+            <a
+              href={BUNDLING_PACKAGE.pdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="py-3 px-5 border border-[#7042f88b] bg-[#03001480] hover:bg-[#7042f833] text-center text-white cursor-pointer rounded-lg text-sm font-medium inline-flex items-center gap-2 hover:scale-105 transition backdrop-blur-sm"
+            >
+              <FaFilePdf className="h-4 w-4 text-cyan-300" />
+              <span>Bundling Package (PDF)</span>
             </a>
           </motion.div>
         </div>
